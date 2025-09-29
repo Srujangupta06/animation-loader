@@ -1,0 +1,17 @@
+.nav-link{
+    color: #858585;
+    text-decoration: none;
+    cursor: pointer;
+    list-style: none;
+    font-size: 16px;
+    white-space: nowrap;
+}
+
+.sm-nav-links-container{
+    position: absolute;
+    top: 50;
+}
+
+::-webkit-scrollbar{
+    display: none;
+}
