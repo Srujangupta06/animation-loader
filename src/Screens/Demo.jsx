@@ -18,14 +18,10 @@ const Demo = () => {
   return (
     <>
       {/* Loader overlay */}
-      <JobLoader loading={loading} />
-      {/* <EmployerLoader loading={loading} /> */}
+      {/* <JobLoader loading={loading} /> */}
+      <EmployerLoader loading={loading} />
       {/* <CommonLoader/> */}
-      {/* Content */}
-      <div style={{ padding: "40px", textAlign: "center" }}>
-        <h1>Welcome to the Job Portal Demo</h1>
-        <p>This content is visible once loading is complete.</p>
-      </div>
+      
     </>
   );
 };
